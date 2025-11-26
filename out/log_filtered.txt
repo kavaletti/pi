@@ -1,0 +1,5 @@
+WARN cache miss
+ERROR failed to open file
+grep -Ei 'error|warn' data/logs/system.log > out/log_filtered.txt
+mkdir -p work/tmp/
+mkdir out

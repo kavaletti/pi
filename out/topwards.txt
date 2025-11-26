@@ -1,0 +1,6 @@
+      3 ut
+      3 in
+      2 id
+      2 dolore
+      2 dolor
+cat data/lorem.txt | tr '[:upper:]' '[:lower:]' | tr -cs '[:alpha:]' '\n' | sort | uniq -c | sort -nr | head -n 5 > out/topwards.txt
